@@ -119,6 +119,6 @@ The website uses a simple frontend architecture without unnecessary libraries or
 # 📊 Project Statistics
 
 ```text
-HTML5        ███████████████████████████████  62.7%
-CSS3         █████████████                  27.1%
+HTML5        ███████████                    45.9%
+CSS3         █████████████                   54.1%
 JavaScript                                  

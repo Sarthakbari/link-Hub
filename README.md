@@ -121,4 +121,4 @@ The website uses a simple frontend architecture without unnecessary libraries or
 ```text
 HTML5        ███████████████████████████████  62.7%
 CSS3         █████████████                  27.1%
-JavaScript   █████                         10.2%
+JavaScript                                  

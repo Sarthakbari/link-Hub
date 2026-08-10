@@ -1,145 +1,124 @@
-Here is your **updated document with a clean footer added (contact info included)** — without making it too long:
+# 🔗 Link Hub — Personal Social & Developer Profile
 
-# 🔗 Link Hub
+<div align="center">
 
-### 🌐 Personal Social & Developer Profile
+<img src="assets/link-hub-preview.png" alt="Link Hub Preview" width="90%">
 
-A clean and responsive **Link Hub** that brings my social media, professional profiles, and development platforms together in one place.
+<br><br>
 
----
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-00C853?style=for-the-badge)](https://link-hub-virid-pi.vercel.app/)
 
-## 📌 About
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)]()
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)]()
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)]()
 
-**Link Hub** is a simple personal profile website created to provide one central location for accessing my important online profiles.
-
-Instead of sharing multiple links separately, visitors can access platforms like **GitHub, LinkedIn, CodePen, Instagram, X/Twitter** and my development projects from a single page.
-
-The project focuses on **clean UI, responsive design, accessibility and simple navigation**.
-
----
-
-## ✨ Features
-
-- 👤 Personal profile with name, image and location
-- 🔗 Multiple social and professional links
-- 💻 Developer profile integration
-- 📱 Responsive design for mobile and desktop
-- 🎨 Modern card-based interface
-- ⚡ Lightweight frontend structure
-- 🚀 Deployed using Vercel
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🌐 Live Website
 
-| Technology   | Usage                       |
-| ------------ | --------------------------- |
-| HTML5        | Page structure              |
-| CSS3         | Styling & responsive layout |
-| JavaScript   | Functionality               |
-| SVG / Icons  | Social icons                |
-| Git & GitHub | Version control             |
-| Vercel       | Deployment                  |
+> 🚀 A centralized digital identity connecting my social profiles, professional platforms and development projects.
 
----
+<div align="center">
 
-## 👨‍💻 My Contribution
+### 🔗 [Visit Link Hub](https://link-hub-virid-pi.vercel.app/)
 
-- Designed and developed the complete frontend interface
-- Created profile and social-link sections
-- Integrated multiple professional and social platforms
-- Built responsive card-based layout
-- Focused on UI consistency and spacing
-- Tested across different devices
-- Deployed using Vercel
+</div>
 
 ---
 
-## 🏗️ Project Structure
+# 📌 About The Project
+
+**Link Hub** is a modern and responsive personal profile website designed to bring multiple online identities together in one convenient location.
+
+Instead of sharing different URLs for GitHub, LinkedIn, CodePen, Instagram, X/Twitter and development projects, this website provides a single destination where visitors can discover everything.
+
+The interface focuses on:
+
+- 🎨 Clean and modern UI
+- 📱 Responsive layouts
+- 🔗 Easy navigation
+- 👤 Personal branding
+- 💻 Developer identity
+- ⚡ Lightweight frontend implementation
+- 🚀 Production deployment
+
+This project was also created as a practical frontend development project to strengthen my knowledge of **HTML, CSS, JavaScript, responsive design, UI/UX and deployment**.
+
+---
+
+# ✨ Key Features
+
+### 👤 Personal Profile
+
+A dedicated profile section displays the user's:
+
+- Profile image
+- Name
+- Personal information
+- Location
+
+### 🔗 Social Link Hub
+
+All important online platforms are organized inside one interface.
+
+Supported destinations include:
+
+- 🐙 GitHub
+- 💼 LinkedIn
+- 🖥️ CodePen
+- 📸 Instagram
+- 𝕏 X / Twitter
+- 🌐 Development Projects
+
+### 📱 Responsive Design
+
+The layout is designed to work across:
+
+`Desktop` → `Tablet` → `Mobile`
+
+The interface uses flexible containers, responsive spacing and mobile-friendly link cards.
+
+### 🎨 Modern UI
+
+The project uses:
+
+- Rounded cards
+- Clean spacing
+- Visual hierarchy
+- Platform icons
+- Minimal navigation
+- Interactive link elements
+
+### ⚡ Lightweight
+
+The website uses a simple frontend architecture without unnecessary libraries or complicated backend infrastructure.
+
+---
+
+# 🛠️ Technologies Used
+
+<div align="center">
+
+| Technology | Purpose |
+|------------|---------|
+| 🟧 HTML5 | Website structure |
+| 🔵 CSS3 | Styling & responsive layouts |
+| 🟨 JavaScript | Frontend functionality |
+| 🎯 SVG / Icons | Platform representation |
+| 🐙 Git | Version control |
+| 🐙 GitHub | Repository management |
+| ▲ Vercel | Deployment |
+
+</div>
+
+---
+
+# 📊 Project Statistics
 
 ```text
-link-hub/
-│
-├── assets/
-│   ├── profile.jpg
-│   └── link-hub-preview.png
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
----
-
-## 🎯 Project Goal
-
-To create a **single digital identity hub** that connects all my professional, social, and development profiles in one place while improving my frontend development skills.
-
----
-
-## 📸 Preview
-
-\<div align="center">
-
-\<img src="assets/link-hub-preview\.png" alt="Link Hub Preview" width="85%">
-
-\</div>
-
----
-
-## 🚀 Future Improvements
-
-- 🌙 Dark / Light mode
-- ✨ Animations
-- 📊 Link analytics
-- 🎨 Custom themes
-- 📱 PWA support
-- 🌐 Custom domain
-
----
-
-## 🌐 Live Project
-
-**🔗 ****[Open Link Hub](https://link-hub-virid-pi.vercel.app/)**
-
----
-
-## 👨‍💻 Developer
-
-### Sarthak Bari
-
-Frontend Developer interested in building **modern, responsive and user-friendly web experiences**.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-## 📬 Contact
-
-If you'd like to connect or collaborate, feel free to reach out:
-
-- 📧 Email: [**sarthakbari@example.com**](mailto\:sarthakbari@example.com)
-- 💼 LinkedIn: [**https://linkedin.com/in/your-profile**](https://linkedin.com/in/your-profile)
-- 🐙 GitHub: [**https://github.com/your-username**](https://github.com/your-username)
-- 📸 Instagram: [**https://instagram.com/your-handle**](https://instagram.com/your-handle)
-
----
-
-\<div align="center">
-
-⭐ **If you like this project, consider starring the repository!**
-
-**Built with ❤️ using HTML, CSS & JavaScript**
-
-\</div>
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
+HTML5        ███████████████████████████████  62.7%
+CSS3         █████████████                  27.1%
+JavaScript   █████                         10.2%
